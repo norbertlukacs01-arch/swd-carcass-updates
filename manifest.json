@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.8.0",
+  "latest_version": "1.8.1",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.8.0.rbz",
-  "sha256": "b5f16f93ae318c3c57273e5640ae81ca9c00a35a941d26d12ab5d97360a556a9",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.8.1.rbz",
+  "sha256": "d093ee31eec03c51854c41d58dcc68ae6558ac8f5af07111ce04b31014c59174",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
-  "telemetry_url": "https://script.google.com/macros/s/AKfycbycWISaSWkmMw5GHYaHYYOd6eKuDmON_0a5xykYbHsThiLN8wLO2PrUWTD5rD8KRZXAqA/exec",
+  "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
     "version": "0.4.0",
     "sketchup": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd_mcp_0.3.1.rbz",
@@ -12,6 +12,7 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
   "release_notes": [
+    "1.8.1 – Változás: a névtelen használati statisztika azt is számolja, hány és milyen típusú szekrény készül. Név, méret és projektadat nem megy el. Kikapcsolható a „Frissítés beállítások…” ablakban.",
     "1.8.0 – Új: a ChatGPT és a Claude építés előtt pontosabban ellenőriz, a kész szekrényt is ellenőrizni tudja, és egyszerre több szekrényt is megépít.",
     "1.7.4 – Javítás: a „Mi változott?” és a frissítési beállítások ablaka több monitornál is a SketchUp közepén nyílik meg.",
     "1.7.3 – Javítás: frissítés után megjelenik a „Mi változott?” ablak, és nem jön hibaüzenet.",

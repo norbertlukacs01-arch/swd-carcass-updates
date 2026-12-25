@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.8.1 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.1.rbz) | A névtelen használati statisztika a szekrények számát és típusát is méri, a háttérben |
 | 1.8.0 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.0.rbz) | A ChatGPT és a Claude pontosabban ellenőriz, és egyszerre több szekrényt is megépít |
 | 1.7.4 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.4.rbz) | Az ablakok több monitornál is a SketchUp közepén nyílnak meg |
 | 1.7.3 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.3.rbz) | Javított „Mi változott?” ablak, hibaüzenet nélküli indulás frissítés után, működő visszaállító gombok |
