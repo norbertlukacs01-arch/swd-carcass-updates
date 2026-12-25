@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.7.4 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.4.rbz) | Az ablakok több monitornál is a SketchUp közepén nyílnak meg |
 | 1.7.3 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.3.rbz) | Javított „Mi változott?” ablak, hibaüzenet nélküli indulás frissítés után, működő visszaállító gombok |
 | 1.7.2 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.2.rbz) | Teljesebb „Kijelölt betöltése”; pánt nélkül maradó felnyíló ajtó és visszahúzott pántoldal már nem készíthető |
 | 1.7.1 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.1.rbz) | Új méretezési szabályok, ChatGPT- és Claude-csatlakoztatás, adatlap |
