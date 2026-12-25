@@ -16,7 +16,8 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Kapcsoló | Verzió | Letöltés |
 |---|---|---|
-| SketchUp | 0.3.0 | [letöltés](files/swd_mcp_0.3.0.rbz) |
+| SketchUp (Másolás gomb a kód mellett) | 0.3.1 | [letöltés](files/swd_mcp_0.3.1.rbz) |
+| SketchUp, korábbi | 0.3.0 | [letöltés](files/swd_mcp_0.3.0.rbz) |
 | Claude | 0.4.0 | [letöltés](files/swd-sketchup_0.4.0.mcpb) |
 | ChatGPT | 0.4.0 | [letöltés](files/SWD-ChatGPT_0.4.0.zip) |
 
