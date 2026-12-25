@@ -1,13 +1,23 @@
 {
-  "latest_version": "1.3.41",
-  "min_sketchup_version": 20,
-  "rbz_url": "https://07f1d8447e.clvaw-cdnwnd.com/8bd1e0c9b35900883c8537940cd332ec/200002235-d8921d8922/SWD_CarcassGenerator.rbz?ph=07f1d8447e",
-  "sha256": "1f01b30425fa68c0ae546c2689a2ddef99aff4de6b9ca4b4dbbdd24fc73bd858",
-  "changelog_url": "https://www.euasztalos.hu/",
+  "latest_version": "1.7.1",
+  "min_sketchup_version": 24,
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.7.1.rbz",
+  "sha256": "4828c77a9fb7c60874ba1e1f420ab64e2da44708f4c58e66ba353ccdb4ad0a0c",
+  "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://script.google.com/macros/s/AKfycbycWISaSWkmMw5GHYaHYYOd6eKuDmON_0a5xykYbHsThiLN8wLO2PrUWTD5rD8KRZXAqA/exec",
+  "connectors": {
+    "version": "0.4.0",
+    "sketchup": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd_mcp_0.3.0.rbz",
+    "claude": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd-sketchup_0.4.0.mcpb",
+    "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
+  },
   "release_notes": [
-    "Új: telemetria URL a manifestből (telemetry_url), így URL csere nem igényel új RBZ-t.",
-    "Fix: Mi újság? ablak nem marad üres – ha kell, a manifestből tölti be a release_notes-t.",
-    "Stabilitás: napi 1× endpoint-frissítés a manifest alapján."
+    "FONTOS: megváltoztak a méretezési szabályok (például az ajtók hézaga és a mélység számítása), ezért ugyanazokkal az adatokkal más alkatrészméretek jöhetnek ki, mint eddig. Szabás előtt ellenőrizd a méreteket.",
+    "Régi szekrények: betöltéskor a külső méret és az ajtók mérete megmarad. Újragenerálás előtt a program rákérdez. Folyamatban lévő munkánál előbb ments másolatot a modellről.",
+    "Új: a ChatGPT és a Claude is csatlakoztatható a SketchUphoz. Az „AI csatlakoztatása” menüpontban találod a letöltéseket és a lépéseket.",
+    "Új: nyomtatható adatlap a szekrényekről.",
+    "Új: ha a pántok és a belső fiókok ütköznek, a program megkérdezi, mi legyen.",
+    "Javítás: több hátlap-, fiók- és összekötőhiba, egymásba lógó alkatrészek.",
+    "SketchUp 2024 vagy újabb szükséges."
   ]
 }
