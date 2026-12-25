@@ -7,7 +7,7 @@
   "telemetry_url": "https://script.google.com/macros/s/AKfycbycWISaSWkmMw5GHYaHYYOd6eKuDmON_0a5xykYbHsThiLN8wLO2PrUWTD5rD8KRZXAqA/exec",
   "connectors": {
     "version": "0.4.0",
-    "sketchup": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd_mcp_0.3.0.rbz",
+    "sketchup": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd_mcp_0.3.1.rbz",
     "claude": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/swd-sketchup_0.4.0.mcpb",
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
