@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.7.1",
+  "latest_version": "1.7.2",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.7.1.rbz",
-  "sha256": "4828c77a9fb7c60874ba1e1f420ab64e2da44708f4c58e66ba353ccdb4ad0a0c",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.7.2.rbz",
+  "sha256": "006fa9b8d21d72a7dd4bee90bcf7e0489d130f195cfccda6f7d78f4001532967",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://script.google.com/macros/s/AKfycbycWISaSWkmMw5GHYaHYYOd6eKuDmON_0a5xykYbHsThiLN8wLO2PrUWTD5rD8KRZXAqA/exec",
   "connectors": {
@@ -12,7 +12,10 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
   "release_notes": [
-    "FONTOS: megváltoztak a méretezési szabályok (például az ajtók hézaga és a mélység számítása), ezért ugyanazokkal az adatokkal más alkatrészméretek jöhetnek ki, mint eddig. Szabás előtt ellenőrizd a méreteket.",
+    "1.7.2 – Javítás: a „Kijelölt betöltése” most a bal és jobb oldali polcszámot, a külön belső fiókokat, a TANDEM PLUS mezőket, a külső fiókok rendszerét és a szekrény anyagait is visszatölti.",
+    "1.7.2 – Változás: felnyíló ajtó függőleges összekötővel nem készíthető, mert a pántnak nincs mihez rögzülnie.",
+    "1.7.2 – Változás: a pántokat tartó oldal, tető vagy alj elöl nem húzható vissza. Ilyenkor a kész szekrényt kézzel kell módosítani.",
+    "FONTOS, ha 1.7.0-nál régebbiről frissítesz: megváltoztak a méretezési szabályok (például az ajtók hézaga és a mélység számítása), ezért ugyanazokkal az adatokkal más alkatrészméretek jöhetnek ki, mint eddig. Szabás előtt ellenőrizd a méreteket.",
     "Régi szekrények: betöltéskor a külső méret és az ajtók mérete megmarad. Újragenerálás előtt a program rákérdez. Folyamatban lévő munkánál előbb ments másolatot a modellről.",
     "Új: a ChatGPT és a Claude is csatlakoztatható a SketchUphoz. Az „AI csatlakoztatása” menüpontban találod a letöltéseket és a lépéseket.",
     "Új: nyomtatható adatlap a szekrényekről.",
