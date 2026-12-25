@@ -1,1 +1,31 @@
-# swd-carcass-updates
+# SWD – Korpusz generátor: kiadások
+
+A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepítési leírás: https://www.euasztalos.hu/korpus-generator/
+
+## Generátor
+
+| Verzió | Kiadva | SketchUp | Letöltés | Változások |
+|---|---|---|---|---|
+| 1.7.1 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.1.rbz) | Új méretezési szabályok, ChatGPT- és Claude-csatlakoztatás, adatlap |
+| 1.3.40 | 2026 | 2020 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.3.40.rbz) | A korábbi méretezési szabályok utolsó közzétett változata |
+
+## ChatGPT- és Claude-kapcsolók
+
+| Kapcsoló | Verzió | Letöltés |
+|---|---|---|
+| SketchUp | 0.3.0 | [letöltés](files/swd_mcp_0.3.0.rbz) |
+| Claude | 0.4.0 | [letöltés](files/swd-sketchup_0.4.0.mcpb) |
+| ChatGPT | 0.4.0 | [letöltés](files/SWD-ChatGPT_0.4.0.zip) |
+
+## Ha hibát kapsz
+
+Írd meg: a generátor verzióját, a SketchUp verzióját, a hibaüzenetet (képernyőkép is jó), és hogy milyen szekrényt készítettél. Cím: swd@euasztalos.hu
+
+## Visszaállás korábbi verzióra
+
+1. Ments másolatot a modellről.
+2. Töltsd le a korábbi verziót a fenti táblázatból.
+3. Extensions > Extension Manager > Install Extension, válaszd ki a fájlt, majd indítsd újra a SketchUpot.
+4. A program továbbra is felajánlja a frissítést. Válaszd a Nemet, amíg a hibát ki nem javítottuk.
+
+Az 1.3.40 más méretezési szabályokkal dolgozik. Az újabb verzióval készült szekrényeket ne generáld újra vele.
