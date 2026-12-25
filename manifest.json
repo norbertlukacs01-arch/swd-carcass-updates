@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.7.3",
+  "latest_version": "1.7.4",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.7.3.rbz",
-  "sha256": "d05e094a73a3ddd5a9b13e53d08e42fc35c7997b56c76ba9ed9936e29003be51",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.7.4.rbz",
+  "sha256": "2c30a4a0099906373a16cb3a50b9a19601f5b9c794f38f59c19832ac2b089d70",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://script.google.com/macros/s/AKfycbycWISaSWkmMw5GHYaHYYOd6eKuDmON_0a5xykYbHsThiLN8wLO2PrUWTD5rD8KRZXAqA/exec",
   "connectors": {
@@ -12,6 +12,7 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
   "release_notes": [
+    "1.7.4 – Javítás: a „Mi változott?” és a frissítési beállítások ablaka több monitornál is a SketchUp közepén nyílik meg.",
     "1.7.3 – Javítás: frissítés után megjelenik a „Mi változott?” ablak, és nem jön hibaüzenet.",
     "1.7.3 – Javítás: idézőjel a szekrény vagy az anyag nevében már nem okoz hibát az ablak megnyitásakor.",
     "1.7.3 – Javítás: működik az „Alap (reset)” és az „Utolsó beállítás” gomb, valamint a frissítési ablakok gombjai.",
