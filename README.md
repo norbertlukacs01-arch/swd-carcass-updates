@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.8.0 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.0.rbz) | A ChatGPT és a Claude pontosabban ellenőriz, és egyszerre több szekrényt is megépít |
 | 1.7.4 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.4.rbz) | Az ablakok több monitornál is a SketchUp közepén nyílnak meg |
 | 1.7.3 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.3.rbz) | Javított „Mi változott?” ablak, hibaüzenet nélküli indulás frissítés után, működő visszaállító gombok |
 | 1.7.2 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.2.rbz) | Teljesebb „Kijelölt betöltése”; pánt nélkül maradó felnyíló ajtó és visszahúzott pántoldal már nem készíthető |
@@ -33,3 +34,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 4. A program továbbra is felajánlja a frissítést. Válaszd a Nemet, amíg a hibát ki nem javítottuk.
 
 Az 1.3.40 más méretezési szabályokkal dolgozik. Az újabb verzióval készült szekrényeket ne generáld újra vele.
+
+## Állandó címek
+
+A letöltőoldal ezekre a verziószám nélküli fájlokra mutat, ezért minden kiadásnál a legfrissebb verzió másolatára kell cserélni őket: `files/SWD_CarcassGenerator.rbz`, `files/swd_mcp.rbz`, `files/swd-sketchup.mcpb`, `files/SWD-ChatGPT.zip`.
