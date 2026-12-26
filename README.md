@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.11.2 | 2026-12-26 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.11.2.rbz) | Anyagtár valódi lapvastagságokkal, elemenként eltérő szín, L alakú sarokszekrény, géphelyes szekrény, új pántszabály, javított élzárás, tanulás saját rajzból |
 | 1.8.1 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.1.rbz) | A névtelen használati statisztika a szekrények számát és típusát is méri, a háttérben |
 | 1.8.0 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.0.rbz) | A ChatGPT és a Claude pontosabban ellenőriz, és egyszerre több szekrényt is megépít |
 | 1.7.4 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.7.4.rbz) | Az ablakok több monitornál is a SketchUp közepén nyílnak meg |
@@ -18,7 +19,8 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Kapcsoló | Verzió | Letöltés |
 |---|---|---|
-| SketchUp (Másolás gomb a kód mellett) | 0.3.1 | [letöltés](files/swd_mcp_0.3.1.rbz) |
+| SketchUp (tanulás saját rajzból) | 0.3.3 | [letöltés](files/swd_mcp_0.3.3.rbz) |
+| SketchUp, korábbi (Másolás gomb a kód mellett) | 0.3.1 | [letöltés](files/swd_mcp_0.3.1.rbz) |
 | SketchUp, korábbi | 0.3.0 | [letöltés](files/swd_mcp_0.3.0.rbz) |
 | Claude | 0.4.0 | [letöltés](files/swd-sketchup_0.4.0.mcpb) |
 | ChatGPT | 0.4.0 | [letöltés](files/SWD-ChatGPT_0.4.0.zip) |
