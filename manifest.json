@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.12.0",
+  "latest_version": "1.12.2",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.12.0.rbz",
-  "sha256": "4969dc1d955e3cf6aca692c0a80e694ff64ed5f90df8cb1b9c85b79e15ff2553",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.12.2.rbz",
+  "sha256": "bc8ea88991c30f391f678feae8373d326eb2292f0ef9504fbd7e1775d5917103",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,9 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
   "release_notes": [
+    "1.12.2 – Új: páraelszívós szekrény teljesen integrált elszívóhoz. A szekrény alján is van lap, az ajtó mögötti takaró ezen áll. Az elszívódoboz magasságát a gép beépítési rajza szerint add meg, az elszívó kivágását pedig külön készítsd el, mert a rajz nem tartalmazza.",
+    "1.12.2 – Változás: a páraelszívós szekrénynek egy hátfala van. Ha a cső a szekrényben fut, a hátfal előrébb kerül, és a cső mögötte megy. A lap csak a hátfalig ér, a hátfal rá van szegezve.",
+    "1.12.2 – Változás: a főzőlapos szekrényben a fiókok közé nem kerül összekötő.",
     "1.12.0 – Új: öt konyhai szekrény a „Gépes szekrények” csoportban: hűtős, pult alatti sütős, főzőlapos, páraelszívós és mosogatós. A gép méreteit mindig a saját beépítési rajza szerint add meg.",
     "1.12.0 – Javítás: a frissítés keresése akkor is működik, ha a hálózat elsőre nem válaszol, a sikertelen keresést pedig a program magától megismétli.",
     "1.11.2 – Új: anyagtár 1280 lapanyaggal. A „Keresés” gombbal névre, dekorkódra vagy vastagságra kereshetsz. A választott lap valódi vastagsága (például 18,3 mm) magától bekerül a méretezésbe, a szekrény külső mérete nem változik.",
