@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.12.0 | 2026-12-27 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.12.0.rbz) | Hűtős, pult alatti sütős, főzőlapos, páraelszívós és mosogatós szekrény, megbízhatóbb frissítéskeresés |
 | 1.11.2 | 2026-12-26 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.11.2.rbz) | Anyagtár valódi lapvastagságokkal, elemenként eltérő szín, L alakú sarokszekrény, géphelyes szekrény, új pántszabály, javított élzárás, tanulás saját rajzból |
 | 1.8.1 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.1.rbz) | A névtelen használati statisztika a szekrények számát és típusát is méri, a háttérben |
 | 1.8.0 | 2026-12-25 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.8.0.rbz) | A ChatGPT és a Claude pontosabban ellenőriz, és egyszerre több szekrényt is megépít |

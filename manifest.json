@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.11.2",
+  "latest_version": "1.12.0",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.11.2.rbz",
-  "sha256": "31c32c2dfe2e3121a0e8d2a47eae158c9c5f4500bdf23e8504a1f80d6c8f3c57",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.12.0.rbz",
+  "sha256": "4969dc1d955e3cf6aca692c0a80e694ff64ed5f90df8cb1b9c85b79e15ff2553",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,8 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.4.0.zip"
   },
   "release_notes": [
+    "1.12.0 – Új: öt konyhai szekrény a „Gépes szekrények” csoportban: hűtős, pult alatti sütős, főzőlapos, páraelszívós és mosogatós. A gép méreteit mindig a saját beépítési rajza szerint add meg.",
+    "1.12.0 – Javítás: a frissítés keresése akkor is működik, ha a hálózat elsőre nem válaszol, a sikertelen keresést pedig a program magától megismétli.",
     "1.11.2 – Új: anyagtár 1280 lapanyaggal. A „Keresés” gombbal névre, dekorkódra vagy vastagságra kereshetsz. A választott lap valódi vastagsága (például 18,3 mm) magától bekerül a méretezésbe, a szekrény külső mérete nem változik.",
     "1.11.2 – Új: a front vastagsága külön is megadható, a korpusz elemei (oldalak, tető, alj, polcok, osztók) pedig eltérő színt kaphatnak.",
     "1.11.2 – Új: L alakú sarokszekrény két ajtóval, és géphelyes szekrény sütőnek, mikrónak, függesztett változatban is.",
