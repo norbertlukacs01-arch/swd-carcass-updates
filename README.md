@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.26.0 | 2026-12-29 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.26.0.rbz) | Golaprofil, Aventos emelők, új pántok, TIP-ON, összekötők, polctartók, lábak, akasztók, vasalatszínek, bárpult, teljes konyha AI-jal; változott alapértékek: 1,5 mm rés a front mögött, 1,5 mm-rel keskenyebb kivehető polc |
 | 1.12.2 | 2026-12-27 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.12.2.rbz) | Páraelszívós szekrény teljesen integrált elszívóhoz, egy hátfallal; főzőlapos szekrény a fiókok közötti összekötő nélkül |
 | 1.12.0 | 2026-12-27 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.12.0.rbz) | Hűtős, pult alatti sütős, főzőlapos, páraelszívós és mosogatós szekrény, megbízhatóbb frissítéskeresés |
 | 1.11.2 | 2026-12-26 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.11.2.rbz) | Anyagtár valódi lapvastagságokkal, elemenként eltérő szín, L alakú sarokszekrény, géphelyes szekrény, új pántszabály, javított élzárás, tanulás saját rajzból |
@@ -21,11 +22,16 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Kapcsoló | Verzió | Letöltés |
 |---|---|---|
-| SketchUp (tanulás saját rajzból) | 0.3.3 | [letöltés](files/swd_mcp_0.3.3.rbz) |
+| SketchUp (az AI magától megkapja az útmutatót) | 0.4.0 | [letöltés](files/swd_mcp_0.4.0.rbz) |
+| SketchUp, korábbi (tanulás saját rajzból) | 0.3.3 | [letöltés](files/swd_mcp_0.3.3.rbz) |
 | SketchUp, korábbi (Másolás gomb a kód mellett) | 0.3.1 | [letöltés](files/swd_mcp_0.3.1.rbz) |
 | SketchUp, korábbi | 0.3.0 | [letöltés](files/swd_mcp_0.3.0.rbz) |
-| Claude | 0.4.0 | [letöltés](files/swd-sketchup_0.4.0.mcpb) |
-| ChatGPT | 0.4.0 | [letöltés](files/SWD-ChatGPT_0.4.0.zip) |
+| Claude | 0.5.0 | [letöltés](files/swd-sketchup_0.5.0.mcpb) |
+| Claude, korábbi | 0.4.0 | [letöltés](files/swd-sketchup_0.4.0.mcpb) |
+| ChatGPT | 0.5.0 | [letöltés](files/SWD-ChatGPT_0.5.0.zip) |
+| ChatGPT, korábbi | 0.4.0 | [letöltés](files/SWD-ChatGPT_0.4.0.zip) |
+
+A ChatGPT-kapcsolóhoz Node.js kell. A telepítője „Tools for Native Modules” ablakában hagyd üresen a négyzetet, és nyomj Nextet. Az ott felkínált programok nem kellenek.
 
 ## Ha hibát kapsz
 
