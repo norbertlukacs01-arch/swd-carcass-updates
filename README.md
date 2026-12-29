@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.26.1 | 2026-12-29 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.26.1.rbz) | Javítás: régebbi szekrény betöltésekor nem marad bekapcsolva a gola |
 | 1.26.0 | 2026-12-29 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.26.0.rbz) | Golaprofil, Aventos emelők, új pántok, TIP-ON, összekötők, polctartók, lábak, akasztók, vasalatszínek, bárpult, teljes konyha AI-jal; változott alapértékek: 1,5 mm rés a front mögött, 1,5 mm-rel keskenyebb kivehető polc |
 | 1.12.2 | 2026-12-27 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.12.2.rbz) | Páraelszívós szekrény teljesen integrált elszívóhoz, egy hátfallal; főzőlapos szekrény a fiókok közötti összekötő nélkül |
 | 1.12.0 | 2026-12-27 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.12.0.rbz) | Hűtős, pult alatti sütős, főzőlapos, páraelszívós és mosogatós szekrény, megbízhatóbb frissítéskeresés |

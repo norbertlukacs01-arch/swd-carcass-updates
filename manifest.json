@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.26.0",
+  "latest_version": "1.26.1",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.26.0.rbz",
-  "sha256": "3fef8354d44c85ce3047d7bab8a9d064ba9943fda3ea7d4efa1bd9ca52a16610",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.26.1.rbz",
+  "sha256": "34a2383bc148cf99bc5e18b5405374b46cedfa9cce9ae2ba9720adbd78f1de73",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,7 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.5.0.zip"
   },
   "release_notes": [
+    "1.26.1 – Javítás: 1.26.0 előtti szekrény betöltésekor már nem marad bekapcsolva a gola, ha az űrlapon utoljára golát használtál.",
     "1.26.0 – FONTOS: néhány alapérték megváltozott. A ráütődő front és a korpusz között 1,5 mm rés van, ezért a szekrény teljes mélysége ennyivel nagyobb. A kivehető polc összesen 1,5 mm-rel keskenyebb a belső méretnél. A felnyíló ajtó pánt helyett Blum Aventos HK top emelőt kap. Mindegyik átállítható. Régi szekrény újragenerálása után ellenőrizd a méreteket és a vasalatokat.",
     "1.26.0 – Új: golaprofil fogantyú nélküli konyhához, alsó, felső és magas szekrényhez is. Alapból ki van kapcsolva. A frontok mérete és az oldalak kivágása magától igazodik. Végzáró és sarokelem nincs benne.",
     "1.26.0 – Új: hat Blum Aventos felnyíló emelő és több Blum pánt, például 155°-os, közé záródó ajtóhoz való és sarokszekrényhez való. Az ajtó a valódi vasalat szerint nyílik.",
