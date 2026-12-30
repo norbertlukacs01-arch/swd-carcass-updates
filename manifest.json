@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.32.0",
+  "latest_version": "1.33.0",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.32.0.rbz",
-  "sha256": "d8c1b3c24fb91977fbb978101a9b0b8bc8d281aad7ed2841142d1fc9239ed1ac",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.33.0.rbz",
+  "sha256": "fb15e98770147ee706d74f61dd07b2bd4a52f0223254979b0c7b85ba7c10ff7c",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,13 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.5.0.zip"
   },
   "release_notes": [
+    "1.33.0 – FIGYELEM: a gola végzáró kivágását gyártás előtt egy darabon próbáld ki! A meglévő szekrényekre az újdonságok csak újragenerálás után kerülnek rá.",
+    "Gyári végzáró a gola profil szabad végeire, a vesetál oszlopánál magától.",
+    "A 3/4-es karusszelhez magától 155 fokos pánt kerül.",
+    "Felső gola az L alakú felső sarokszekrényen és a teljesen integrált páraelszívó szekrényen; akasztó és TIP-ON az L alakú sarokszekrényen.",
+    "A frontok száliránya fekvő is lehet.",
+    "Önálló lapok kivágása és 45 fokos illesztése, AI-val.",
+    "Új elrendezés-ellenőrzések: szabad golavég, ajtó nyitási mód nélkül, nem kapható pultszélesség, kettévágott falburkolat, nem egy síkban álló frontok és takaróoldal. A pultnál a 900 mm-t még kapható méretnek veszi, valójában 920 mm-es van; a következő változat javítja.",
     "1.32.0 – Takart sarokszekrény: választható vesetál (LeMans II, 400/450/500/600) és Magic Corner, oszloppal, furatokkal, cikkszámokkal; az ajtóval együtt nyílnak.",
     "L alakú sarokszekrény: választható 3/4-es karusszel (700 vagy 820 mm-es tálca). A szárak mélysége az alapértéknél nagyobb kell legyen, a generátor megírja, mennyi.",
     "L alakú sarokszekrény: a gola profil a belső sarokban is végigfut, és bútorlábak, polctartók is kerülnek bele.",
