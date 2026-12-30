@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.27.1",
+  "latest_version": "1.29.1",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.27.1.rbz",
-  "sha256": "91877393c0b96855ec8b2d780d6369ba439b45a5529912bbe168bade83933913",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.29.1.rbz",
+  "sha256": "29ce87054cd80f649c90c8a89dceab2bef194f80c2de251751657ac90e15552e",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,12 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.5.0.zip"
   },
   "release_notes": [
+    "1.29.1 – LED-profilok hét típusban: bemart vagy rátett, a felső szekrények alatt, munkalapban és takaróoldalban is, sarokban 45 fokos vágással.",
+    "Üveges ajtó: keretes front víztiszta, szürke vagy matt üveggel, állítható keretszélességgel.",
+    "A generátor észreveszi, ha egy lapba kézzel hornyot martak vagy furatot tettek, és újragenerálás előtt kérdez. Az új vagy újragenerált szekrényeken működik.",
+    "AI-val rajzolt konyhánál alaposabb ellenőrzés: elzárt ajtó és fiók, rossz helyen lévő lábazat, frontba lógó lap, idegen láb, kettőzött sarokléc.",
+    "Régi, kézzel rajzolt konyha szekrényeinek kigyűjtése és összevetése az új rajzzal, AI-val.",
+    "Rövidebb AI-útmutató, az elején a konyharajzolás szabályaival.",
     "1.27.1 – Javítás: a sarokszekrény fix frontja és sarokpasszléce ugyanazt az élzárást és színt kapja, mint az ajtó. A már kész sarokszekrényeket ehhez újra kell generálni.",
     "1.27.0 – A gola végigfut az alsó soron: L profil a sarokszekrény ajtaja fölött, C profil a magas szekrény alsó fiókjai között.",
     "Gola a mosogatógép fölött: jelöld ki a két szomszédot, és válaszd a Bővítmények menüben a „SWD – Gola a gép fölé, a két kijelölt elem közé” pontot. Szól, ha a gép nem fér be alá.",
