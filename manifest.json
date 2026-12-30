@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.29.1",
+  "latest_version": "1.30.1",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.29.1.rbz",
-  "sha256": "29ce87054cd80f649c90c8a89dceab2bef194f80c2de251751657ac90e15552e",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.30.1.rbz",
+  "sha256": "0f898be1053776978486897d5f1015b46fb415f22c44b6026720db6a74a6a041",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,12 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.5.0.zip"
   },
   "release_notes": [
+    "1.30.1 – FIGYELEM, változtak a fiókok méretei! A régi szekrényeket generáld újra, és a korábbi változattal kiadott szabásméreteket ellenőrizd, mielőtt gyártasz.",
+    "Méretváltozás, TANDEM fa fiók: a fióktest 10 mm-rel rövidebb a sínnél (500-as sínhez 490 mm), és feljebb áll.",
+    "Méretváltozás, Merivobox: a fenék 9 mm-rel keskenyebb, a hátfal 5–11 mm-rel magasabb, az N, M és K típusnak 3 mm-rel több hely kell.",
+    "Méretváltozás, Legrabox: az N típus legalább 80 mm helyet kér, és a fenék alján a két szélen 38 × 8 mm-es falc kell.",
+    "A fiókok a gyári magasságban állnak a sín fölött, és a fém oldal meg a sín is látszik a rajzon (Tandembox antaro, Legrabox, Merivobox, Matrixbox; TANDEM fa fióknál a sín). A GTV Axis Pro oldala nincs megrajzolva.",
+    "Az elrendezés ellenőrzése jelzi, ha a lábazat átmegy egy szekrény lábán, vagy ha a padlóig érő oldaltakarás a lábazat útjában van.",
     "1.29.1 – LED-profilok hét típusban: bemart vagy rátett, a felső szekrények alatt, munkalapban és takaróoldalban is, sarokban 45 fokos vágással.",
     "Üveges ajtó: keretes front víztiszta, szürke vagy matt üveggel, állítható keretszélességgel.",
     "A generátor észreveszi, ha egy lapba kézzel hornyot martak vagy furatot tettek, és újragenerálás előtt kérdez. Az új vagy újragenerált szekrényeken működik.",
