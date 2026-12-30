@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.33.1",
+  "latest_version": "1.34.0",
   "min_sketchup_version": 24,
-  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.33.1.rbz",
-  "sha256": "0704527b6982fdcccc7b383235a8827a527066e0a635ffd5ab39c56956f31ecb",
+  "rbz_url": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD_CarcassGenerator_1.34.0.rbz",
+  "sha256": "f0cfe3eea6d15b815a70b437320a3c18b6f6a9a79573751e371a91d2c7ef820a",
   "changelog_url": "https://www.euasztalos.hu/korpus-generator/",
   "telemetry_url": "https://pzyfsslkhxczuxuruvic.supabase.co/functions/v1/usage",
   "connectors": {
@@ -12,6 +12,11 @@
     "chatgpt": "https://norbertlukacs01-arch.github.io/swd-carcass-updates/files/SWD-ChatGPT_0.5.0.zip"
   },
   "release_notes": [
+    "1.34.0 – Választható a Juvio II élbe mart fogantyúprofil: a front 31 mm-rel rövidebb lesz, és a profil újrageneráláskor is megmarad. FIGYELEM: a horony szélességét a gyártó nem adja meg, gyártás előtt próbadarabon mérd ki!",
+    "Az üveges ajtó kerete fekete vagy eloxált alumínium is lehet.",
+    "A lábak csavarjai és furataik alapból nem kerülnek a rajzra, csak ha kéred. A korpuszösszekötő is kikapcsolható: az űrlap megjegyzi az utoljára választottat, ezért ha nem kell, állítsd egyszer „Nem rajzolja” értékre.",
+    "A lábazat tompán ütközik a takaróoldalnak, és az elrendezés ellenőrzése szól, ha az éle elé fut.",
+    "A meglévő szekrényeket újra kell generálni, hogy megkapják az újításokat.",
     "1.33.1 – Minden L alakú sarokszekrény magától 155 fokos pántot kap, nem csak a karusszeles. A meglévőket ehhez újra kell generálni.",
     "A pultszélesség ellenőrzése a kapható méretekhez mér: 600, 635 és 920 mm. 900-as pult nincs, ezt már az AI-útmutató sem ajánlja.",
     "A 20 mm-nél vékonyabb pultot kompaktlemeznek veszi, annak a szélességére nem szól.",

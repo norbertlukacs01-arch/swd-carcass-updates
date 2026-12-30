@@ -6,6 +6,7 @@ A generátor innen kapja a frissítéseit. A legfrissebb változat és a telepí
 
 | Verzió | Kiadva | SketchUp | Letöltés | Változások |
 |---|---|---|---|---|
+| 1.34.0 | 2026-12-30 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.34.0.rbz) | Juvio II élfogantyú, alumíniumkeretes üvegajtó, csavarok csak kérésre |
 | 1.33.1 | 2026-12-30 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.33.1.rbz) | 155 fokos pánt minden L alakú sarokszekrényen, javított pultszélesség-ellenőrzés |
 | 1.33.0 | 2026-12-30 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.33.0.rbz) | Gola végzárók, felső gola a sarokban, fekvő szálirány, új ellenőrzések |
 | 1.32.0 | 2026-12-30 | 2024 vagy újabb | [letöltés](files/SWD_CarcassGenerator_1.32.0.rbz) | Sarokvasalatok: vesetál, Magic Corner, 3/4-es karusszel; gola az L alakú sarokban |
